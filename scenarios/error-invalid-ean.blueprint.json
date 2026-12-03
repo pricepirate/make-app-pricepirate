@@ -3,7 +3,7 @@
   "flow": [
     {
       "id": 1,
-      "module": "app#pricepirate-price-api-wgy97z:getOffers",
+      "module": "app#pricepirate-price-api:getOffers",
       "version": 1,
       "parameters": {
         "__IMTCONN__": "{{CONNECTION_ID}}"

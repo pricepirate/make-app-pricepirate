@@ -3,7 +3,7 @@
   "flow": [
     {
       "id": 1,
-      "module": "app#pricepirate-price-api-wgy97z:getAccount",
+      "module": "app#pricepirate-price-api:getAccount",
       "version": 1,
       "parameters": {
         "__IMTCONN__": "{{CONNECTION_ID}}"
@@ -32,7 +32,7 @@
           "flow": [
             {
               "id": 3,
-              "module": "app#pricepirate-price-api-wgy97z:makeApiCall",
+              "module": "app#pricepirate-price-api:makeApiCall",
               "version": 1,
               "parameters": {
                 "__IMTCONN__": "{{CONNECTION_ID}}"
@@ -61,7 +61,7 @@
           "flow": [
             {
               "id": 4,
-              "module": "app#pricepirate-price-api-wgy97z:startPriceJob",
+              "module": "app#pricepirate-price-api:startPriceJob",
               "version": 1,
               "parameters": {
                 "__IMTCONN__": "{{CONNECTION_ID}}"
@@ -99,7 +99,7 @@
             },
             {
               "id": 6,
-              "module": "app#pricepirate-price-api-wgy97z:getJobResults",
+              "module": "app#pricepirate-price-api:getJobResults",
               "version": 1,
               "parameters": {
                 "__IMTCONN__": "{{CONNECTION_ID}}"
@@ -121,7 +121,7 @@
           "flow": [
             {
               "id": 7,
-              "module": "app#pricepirate-price-api-wgy97z:getOffers",
+              "module": "app#pricepirate-price-api:getOffers",
               "version": 1,
               "parameters": {
                 "__IMTCONN__": "{{CONNECTION_ID}}"
@@ -148,7 +148,7 @@
           "flow": [
             {
               "id": 8,
-              "module": "app#pricepirate-price-api-wgy97z:getOffers",
+              "module": "app#pricepirate-price-api:getOffers",
               "version": 1,
               "parameters": {
                 "__IMTCONN__": "{{CONNECTION_ID}}"
@@ -176,7 +176,7 @@
           "flow": [
             {
               "id": 9,
-              "module": "app#pricepirate-price-api-wgy97z:listJobs",
+              "module": "app#pricepirate-price-api:listJobs",
               "version": 1,
               "parameters": {
                 "__IMTCONN__": "{{CONNECTION_ID}}"

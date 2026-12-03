@@ -84,7 +84,8 @@ async function deploy(built) {
     return text ? JSON.parse(text) : {};
   }
 
-  // Make appends a random suffix to new app names, e.g. pricepirate-price-api-wgy97z.
+  // Make appends a random suffix to new app names (ours was pricepirate-price-api-wgy97z until
+  // approval, when Make renamed it to pricepirate-price-api), so match by prefix.
   const { apps } = await call("GET", "/sdk/apps");
   const existing = apps.find((a) => a.name === appName || a.name.startsWith(`${appName}-`));
   if (existing) appName = existing.name;
